@@ -52,3 +52,53 @@ h1 {
   background-color: var(--orik-orange);
   color: white;
 }
+
+/* 6. Section Transition Defaults */
+/* This ensures sections are ready to be "faded in" by the JS */
+section {
+  transition: all 1000ms ease-out;
+}
+
+.opacity-0 {
+  opacity: 0;
+}
+
+.opacity-100 {
+  opacity: 1;
+}
+
+.translate-y-10 {
+  transform: translateY(2.5rem); /* Matches Tailwind's y-10 */
+}
+
+.translate-y-0 {
+  transform: translateY(0);
+}
+
+/* 7. Mobile Menu Fixes */
+/* Ensures the menu is truly full-screen and above everything */
+#mobile-menu {
+    position: fixed;
+    inset: 0;
+    height: 100vh;
+    height: 100dvh; /* Adapts to mobile browser UI */
+    width: 100vw;
+    background-color: rgba(5, 5, 5, 0.98);
+    z-index: 10000 !important; /* Extremely high to stay above animations */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Add this to prevent accidental horizontal scrolling on mobile */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+/* 8. Text Clipping Fix */
+/* Prevents long venue names or titles from breaking the layout */
+.tracking-tighter {
+  word-break: keep-all;
+}

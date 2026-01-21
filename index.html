@@ -9,6 +9,13 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-[#050505] text-white flex flex-col">
+    <div id="mobile-menu" class="fixed inset-0 bg-black/98 z-[9999] flex flex-col items-center justify-center space-y-10 text-3xl font-black uppercase transition-transform duration-500 translate-x-full md:hidden">
+        <a href="#music" class="mobile-link hover:text-orange-500">Music</a>
+        <a href="#vibe" class="mobile-link hover:text-orange-500">The Vibe</a>
+        <a href="#dates" class="mobile-link hover:text-orange-500">Dates</a>
+        <a href="#contact" class="mobile-link px-8 py-3 bg-orange-600 rounded-full">Book Now</a>
+    </div>
+
     <section class="relative h-screen w-full overflow-hidden bg-black">
   
         <div class="absolute inset-0 z-0">
@@ -16,13 +23,20 @@
             <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-black/40"></div>
         </div>
 
-        <nav class="relative z-20 flex items-center justify-between px-8 py-6 backdrop-blur-md bg-white/5">
+        <nav class="relative z-30 flex items-center justify-between px-8 py-6 backdrop-blur-md bg-white/5">
             <div class="text-2xl font-black tracking-widest text-white">ORIK</div>
-            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase">
-            <a href="#music" class="hover:text-orange-500 transition">Music</a>
-            <a href="#vibe" class="hover:text-orange-500 transition">The Vibe</a>
-            <a href="#dates" class="hover:text-orange-500 transition">Dates</a>
-            <a href="#contact" class="px-4 py-2 bg-orange-600 rounded-full hover:bg-orange-500 transition">Book Now</a>
+            
+            <button id="menu-btn" class="block md:hidden text-white focus:outline-none z-50">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase items-center">
+                <a href="#music" class="hover:text-orange-500 transition">Music</a>
+                <a href="#vibe" class="hover:text-orange-500 transition">The Vibe</a>
+                <a href="#dates" class="hover:text-orange-500 transition">Dates</a>
+                <a href="#contact" class="px-4 py-2 bg-orange-600 rounded-full hover:bg-orange-500 transition text-xs">Book Now</a>
             </div>
         </nav>
 
