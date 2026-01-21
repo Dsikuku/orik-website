@@ -1,0 +1,54 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* 1. Global Vibes */
+:root {
+  --orik-orange: #f97316; /* Tailwind orange-500 */
+  --orik-magenta: #ff007a;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #050505;
+  font-family: 'Inter', sans-serif; /* We'll use a clean font for body */
+  overflow-x: hidden;
+}
+
+/* 2. The Headliner Glow (ORIK Title) */
+h1 {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.1),
+               0 0 40px rgba(249, 115, 22, 0.2);
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+}
+
+/* 3. Afro-House Pulse Animation */
+/* This mimics a 124 BPM heartbeat */
+@keyframes beat {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.02); opacity: 0.9; }
+}
+
+.animate-beat {
+  animation: beat 0.48s infinite ease-in-out; /* ~124 BPM */
+}
+
+/* 4. Background Motion */
+@keyframes slow-zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.1); }
+}
+
+.animate-slow-zoom {
+  animation: slow-zoom 20s infinite alternate ease-in-out;
+}
+
+/* 5. Custom Button Glow */
+.btn-glow:hover {
+  box-shadow: 0 0 20px var(--orik-orange);
+  background-color: var(--orik-orange);
+  color: white;
+}

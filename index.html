@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORIK | Afro-House</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#050505] text-white flex flex-col">
+    <section class="relative h-screen w-full overflow-hidden bg-black">
+  
+        <div class="absolute inset-0 z-0">
+            <img src="assets/images/hero-orik.jpg" alt="Orik DJ Set" class="h-full w-full object-cover opacity-60 scale-105 animate-slow-zoom">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-black/40"></div>
+        </div>
+
+        <nav class="relative z-20 flex items-center justify-between px-8 py-6 backdrop-blur-md bg-white/5">
+            <div class="text-2xl font-black tracking-widest text-white">ORIK</div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase">
+            <a href="#music" class="hover:text-orange-500 transition">Music</a>
+            <a href="#vibe" class="hover:text-orange-500 transition">The Vibe</a>
+            <a href="#dates" class="hover:text-orange-500 transition">Dates</a>
+            <a href="#contact" class="px-4 py-2 bg-orange-600 rounded-full hover:bg-orange-500 transition">Book Now</a>
+            </div>
+        </nav>
+
+        <div class="relative z-10 flex flex-col items-center justify-center h-[80vh] text-center px-4">
+            <h2 class="text-orange-500 text-sm md:text-lg font-bold tracking-[0.3em] uppercase mb-4 animate-fade-in">
+            Toronto's Afro-House Authority
+            </h2>
+            <h1 class="text-7xl md:text-9xl font-black italic tracking-tighter text-white mb-6 uppercase animate-beat">
+                ORIK
+            </h1>
+            <p class="text-lg md:text-2xl text-gray-300 max-w-2xl font-light tracking-wide mb-10">
+            THE RHYTHM OF THE 6IX
+            </p>
+            
+            <a href="#music" class="btn-glow group relative inline-flex items-center justify-center px-8 py-4 font-bold text-white transition-all duration-300 bg-transparent border-2 border-white rounded-full">
+                <span class="relative">LISTEN TO LATEST SET</span>
+            </a>
+        </div>
+
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10">
+            <div class="w-[1px] h-12 bg-gradient-to-b from-orange-500 to-transparent animate-bounce"></div>
+        </div>
+
+    </section>
+
+    <!-- Music Section -->
+    <section id="music" class="py-24 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-center space-x-4 mb-12">
+                <div class="h-1 w-12 bg-orange-500"></div>
+                <h2 class="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter">
+                    The Mixes
+                </h2>
+            </div>
+
+            <div class="relative group p-1 rounded-3xl bg-gradient-to-br from-orange-500/20 to-purple-600/20 shadow-2xl">
+                <div class="bg-white/5 backdrop-blur-xl rounded-[22px] overflow-hidden border border-white/10 p-4 md:p-8">
+                    <iframe 
+                        width="100%" 
+                        height="300" 
+                        scrolling="no" 
+                        frameborder="no" 
+                        allow="autoplay" 
+                        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1545634516&color=%23f97316&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+                    </iframe>
+                </div>
+                
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-orange-500/30 blur-3xl rounded-full"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vibe Section  -->
+    <section id="vibe" class="py-24 px-6 bg-[#050505]">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            
+            <div class="aspect-video rounded-3xl overflow-hidden border-2 border-orange-500/30 shadow-2xl">
+                <iframe 
+                    class="w-full h-full" 
+                    src="https://www.youtube.com/embed/goQ9KFp_Y0Y" 
+                    title="Afro House Mix 2026 Placeholder" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div>
+                <h3 class="text-orange-500 font-bold uppercase tracking-widest mb-2">Live Experience</h3>
+                <h2 class="text-4xl font-black text-white mb-6 uppercase">Energy in Motion</h2>
+                <p class="text-gray-400 leading-relaxed mb-8">
+                    Orik brings a unique fusion of deep tribal rhythms and modern Toronto club energy. Watch the latest live set recorded at King West.
+                </p>
+                <a href="https://youtube.com" class="text-white font-bold border-b-2 border-orange-500 pb-1 hover:text-orange-500 transition-colors">
+                    Subscribe on YouTube
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dates Section -->
+     <section id="dates" class="py-24 px-6 bg-black text-white">
+        <div class="max-w-4xl mx-auto">
+            
+            <div class="mb-16 text-center">
+                <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-4">Live Dates</h2>
+                <div class="h-1 w-24 bg-orange-600 mx-auto"></div>
+            </div>
+
+            <div class="space-y-4">
+                
+                <div class="group flex flex-col md:flex-row items-center justify-between p-6 rounded-2xl border border-white/5 bg-white/5 hover:bg-orange-600/10 hover:border-orange-500/50 transition-all duration-300">
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12 text-center md:text-left">
+                        <div class="mb-4 md:mb-0">
+                            <span class="block text-2xl font-black text-orange-500">MAY 15</span>
+                            <span class="text-xs uppercase tracking-widest opacity-50">Saturday</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold uppercase">Coda Toronto</h3>
+                            <p class="text-sm text-gray-400">794 Bathurst St, Toronto, ON</p>
+                        </div>
+                    </div>
+                    <div class="mt-6 md:mt-0">
+                        <a href="#" class="px-6 py-2 border border-white/20 rounded-full text-sm font-bold hover:bg-white hover:text-black transition uppercase">
+                            Tickets
+                        </a>
+                    </div>
+                </div>
+
+                <div class="group flex flex-col md:flex-row items-center justify-between p-6 rounded-2xl border border-white/5 bg-white/5 hover:bg-orange-600/10 hover:border-orange-500/50 transition-all duration-300">
+                    <div class="flex flex-col md:flex-row items-center md:space-x-12 text-center md:text-left">
+                        <div class="mb-4 md:mb-0">
+                            <span class="block text-2xl font-black text-orange-500">JUN 02</span>
+                            <span class="text-xs uppercase tracking-widest opacity-50">Friday</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold uppercase">The Drake Underground</h3>
+                            <p class="text-sm text-gray-400">1150 Queen St W, Toronto, ON</p>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="px-6 py-2 text-gray-500 text-sm font-bold uppercase italic">Guestlist Only</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+     <section id="contact" class="py-24 px-6 bg-[#050505] relative overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-orange-600/10 blur-[120px] rounded-full"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <div class="flex flex-col justify-center">
+                    <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-8">Let's <span class="text-orange-500">Groove</span></h2>
+                    <p class="text-gray-400 text-lg mb-10 max-w-md">For booking inquiries, collaborations, or just to say hi. Follow the journey on the socials below.</p>
+                    
+                    <div class="flex flex-wrap gap-6 mb-12">
+                        <a href="#" class="p-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-orange-600 hover:scale-110 transition-all duration-300">
+                            <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram" class="w-6 h-6 invert">
+                        </a>
+                        <a href="#" class="p-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-orange-600 hover:scale-110 transition-all duration-300">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube" class="w-6 h-6 invert">
+                        </a>
+                        <a href="#" class="p-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-orange-600 hover:scale-110 transition-all duration-300">
+                            <img src="https://cdn-icons-png.flaticon.com/512/145/145810.png" alt="SoundCloud" class="w-6 h-6 invert">
+                        </a>
+                    </div>
+
+                    <a href="assets/EPK_Orik.pdf" download class="inline-flex items-center space-x-3 text-orange-500 font-bold tracking-widest hover:text-white transition">
+                        <span>DOWNLOAD PRESS KIT (PDF)</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-lg border border-white/10 p-8 md:p-12 rounded-[2rem]">
+                    <form action="#" class="space-y-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Your Name</label>
+                            <input type="text" class="w-full bg-transparent border-b border-white/20 py-3 focus:outline-none focus:border-orange-500 transition text-white" placeholder="Name or Agency">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Email Address</label>
+                            <input type="email" class="w-full bg-transparent border-b border-white/20 py-3 focus:outline-none focus:border-orange-500 transition text-white" placeholder="email@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Message</label>
+                            <textarea rows="4" class="w-full bg-transparent border-b border-white/20 py-3 focus:outline-none focus:border-orange-500 transition text-white" placeholder="Tell Orik about your event..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-5 bg-orange-600 text-white font-black uppercase tracking-widest rounded-xl hover:bg-orange-500 active:scale-95 transition-all duration-300">
+                            Send Booking Request
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <footer class="mt-24 pt-12 border-t border-white/5 text-center text-gray-600 text-sm">
+            <p>&copy; 2026 ORIK MUSIC. TORONTO BASED. WORLDWIDE VIBES.</p>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
