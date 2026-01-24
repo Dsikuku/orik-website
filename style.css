@@ -15,6 +15,7 @@ body {
   background-color: #050505;
   font-family: 'Inter', sans-serif; /* We'll use a clean font for body */
   overflow-x: hidden;
+  cursor: default;
 }
 
 /* 2. The Headliner Glow (ORIK Title) */
@@ -75,7 +76,7 @@ section {
   transform: translateY(0);
 }
 
-/* 7. Mobile Menu Fixes */
+/* 7. Mobile Menu */
 /* Ensures the menu is truly full-screen and above everything */
 #mobile-menu {
     position: fixed;
@@ -97,8 +98,14 @@ html, body {
     overflow-x: hidden;
 }
 
-/* 8. Text Clipping Fix */
+/* 8. Text Clipping */
 /* Prevents long venue names or titles from breaking the layout */
 .tracking-tighter {
   word-break: keep-all;
+}
+
+#cursor-glow {
+    will-change: transform;
+    /* ensures the glow doesn't block you from clicking buttons */
+    pointer-events: none; 
 }
