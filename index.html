@@ -5,10 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ORIK | Afro-House</title>
     <link rel="stylesheet" href="style.css">
-
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-[#050505] text-white flex flex-col">
+
+    <div id="cursor-glow" class="fixed top-0 left-0 w-8 h-8 bg-orange-500 rounded-full blur-2xl opacity-40 pointer-events-none z-[9999] transition-transform duration-75 ease-out"></div>
+
+    <!-- Mobile Menu -->
     <div id="mobile-menu" class="fixed inset-0 bg-black/98 z-[9999] flex flex-col items-center justify-center space-y-10 text-3xl font-black uppercase transition-transform duration-500 translate-x-full md:hidden">
         <a href="#music" class="mobile-link hover:text-orange-500">Music</a>
         <a href="#vibe" class="mobile-link hover:text-orange-500">The Vibe</a>
@@ -16,39 +19,40 @@
         <a href="#contact" class="mobile-link px-8 py-3 bg-orange-600 rounded-full">Book Now</a>
     </div>
 
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full z-[100] flex items-center justify-between px-8 py-6 backdrop-blur-md bg-black/40 border-b border-white/5">
+        <div class="text-2xl font-black tracking-widest text-white">ORIK</div>
+        
+        <button id="menu-btn" class="block md:hidden text-white focus:outline-none z-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+        </button>
+
+        <div class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase items-center">
+            <a href="#music" class="hover:text-orange-500 transition">Music</a>
+            <a href="#vibe" class="hover:text-orange-500 transition">The Vibe</a>
+            <a href="#dates" class="hover:text-orange-500 transition">Dates</a>
+            <a href="#contact" class="px-4 py-2 bg-orange-600 rounded-full hover:bg-orange-500 transition text-xs">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
     <section class="relative h-screen w-full overflow-hidden bg-black">
-  
         <div class="absolute inset-0 z-0">
             <img src="assets/images/hero-orik.jpg" alt="Orik DJ Set" class="h-full w-full object-cover opacity-60 scale-105 animate-slow-zoom">
             <div class="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-black/40"></div>
         </div>
 
-        <nav class="relative z-30 flex items-center justify-between px-8 py-6 backdrop-blur-md bg-white/5">
-            <div class="text-2xl font-black tracking-widest text-white">ORIK</div>
-            
-            <button id="menu-btn" class="block md:hidden text-white focus:outline-none z-50">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
-                </svg>
-            </button>
-
-            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-widest uppercase items-center">
-                <a href="#music" class="hover:text-orange-500 transition">Music</a>
-                <a href="#vibe" class="hover:text-orange-500 transition">The Vibe</a>
-                <a href="#dates" class="hover:text-orange-500 transition">Dates</a>
-                <a href="#contact" class="px-4 py-2 bg-orange-600 rounded-full hover:bg-orange-500 transition text-xs">Book Now</a>
-            </div>
-        </nav>
-
-        <div class="relative z-10 flex flex-col items-center justify-center h-[80vh] text-center px-4">
+        <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-4 pt-20">
             <h2 class="text-orange-500 text-sm md:text-lg font-bold tracking-[0.3em] uppercase mb-4 animate-fade-in">
-            Toronto's Afro-House Authority
+                Toronto's Afro-House Authority
             </h2>
             <h1 class="text-7xl md:text-9xl font-black italic tracking-tighter text-white mb-6 uppercase animate-beat">
                 ORIK
             </h1>
             <p class="text-lg md:text-2xl text-gray-300 max-w-2xl font-light tracking-wide mb-10">
-            THE RHYTHM OF THE 6IX
+                THE RHYTHM OF THE 6IX
             </p>
             
             <a href="#music" class="btn-glow group relative inline-flex items-center justify-center px-8 py-4 font-bold text-white transition-all duration-300 bg-transparent border-2 border-white rounded-full">
@@ -59,7 +63,6 @@
         <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10">
             <div class="w-[1px] h-12 bg-gradient-to-b from-orange-500 to-transparent animate-bounce"></div>
         </div>
-
     </section>
 
     <!-- Music Section -->
@@ -83,16 +86,14 @@
                         src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1545634516&color=%23f97316&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
                     </iframe>
                 </div>
-                
                 <div class="absolute -top-10 -right-10 w-32 h-32 bg-orange-500/30 blur-3xl rounded-full"></div>
             </div>
         </div>
     </section>
 
-    <!-- Vibe Section  -->
+    <!-- Vibe Section -->
     <section id="vibe" class="py-24 px-6 bg-[#050505]">
         <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            
             <div class="aspect-video rounded-3xl overflow-hidden border-2 border-orange-500/30 shadow-2xl">
                 <iframe 
                     class="w-full h-full" 
@@ -118,17 +119,40 @@
         </div>
     </section>
 
-    <!-- Dates Section -->
-     <section id="dates" class="py-24 px-6 bg-black text-white">
-        <div class="max-w-4xl mx-auto">
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex items-center space-x-4 mb-12">
+                <div class="h-1 w-12 bg-orange-500"></div>
+                <h2 class="text-3xl md:text-5xl font-black text-white uppercase tracking-tighter">The Gallery</h2>
+            </div>
             
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="overflow-hidden rounded-xl h-64 group">
+                    <img src="assets/images/gallery-1.jpg" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 group-hover:scale-110" alt="Orik 1">
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 md:h-80 group">
+                    <img src="assets/images/gallery-2.jpg" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 group-hover:scale-110" alt="Orik 2">
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 group">
+                    <img src="assets/images/gallery-3.jpg" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 group-hover:scale-110" alt="Orik 3">
+                </div>
+                <div class="overflow-hidden rounded-xl h-64 md:mt-16 group">
+                    <img src="assets/images/gallery-4.jpg" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 group-hover:scale-110" alt="Orik 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dates Section -->
+    <section id="dates" class="py-24 px-6 bg-black text-white">
+        <div class="max-w-4xl mx-auto">
             <div class="mb-16 text-center">
                 <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-4">Live Dates</h2>
                 <div class="h-1 w-24 bg-orange-600 mx-auto"></div>
             </div>
 
             <div class="space-y-4">
-                
                 <div class="group flex flex-col md:flex-row items-center justify-between p-6 rounded-2xl border border-white/5 bg-white/5 hover:bg-orange-600/10 hover:border-orange-500/50 transition-all duration-300">
                     <div class="flex flex-col md:flex-row items-center md:space-x-12 text-center md:text-left">
                         <div class="mb-4 md:mb-0">
@@ -162,21 +186,19 @@
                         <span class="px-6 py-2 text-gray-500 text-sm font-bold uppercase italic">Guestlist Only</span>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
 
     <!-- Contact Section -->
-     <section id="contact" class="py-24 px-6 bg-[#050505] relative overflow-hidden">
+    <section id="contact" class="py-24 px-6 bg-[#050505] relative overflow-hidden">
         <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-orange-600/10 blur-[120px] rounded-full"></div>
 
         <div class="max-w-6xl mx-auto relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
-                
                 <div class="flex flex-col justify-center">
                     <h2 class="text-5xl md:text-7xl font-black uppercase tracking-tighter mb-8">Let's <span class="text-orange-500">Groove</span></h2>
-                    <p class="text-gray-400 text-lg mb-10 max-w-md">For booking inquiries, collaborations, or just to say hi. Follow the journey on the socials below.</p>
+                    <p class="text-gray-400 text-lg mb-10 max-w-md">For booking inquiries, collaborations, or just to say hi.</p>
                     
                     <div class="flex flex-wrap gap-6 mb-12">
                         <a href="#" class="p-4 bg-white/5 border border-white/10 rounded-2xl hover:bg-orange-600 hover:scale-110 transition-all duration-300">
@@ -217,10 +239,10 @@
                         </button>
                     </form>
                 </div>
-
             </div>
         </div>
 
+        <!-- Footer -->
         <footer class="mt-24 pt-12 border-t border-white/5 text-center text-gray-600 text-sm">
             <p>&copy; 2026 ORIK MUSIC. TORONTO BASED. WORLDWIDE VIBES.</p>
         </footer>

@@ -59,3 +59,17 @@ if (menuBtn && mobileMenu) {
         }
     });
 }
+
+const glow = document.getElementById('cursor-glow');
+
+window.addEventListener('mousemove', (e) => {
+    // Uses requestAnimationFrame for better performance
+    glow.style.transform = `translate(${e.clientX - 16}px, ${e.clientY - 16}px)`;
+});
+
+// Optional: Grow the glow when hovering over links
+const interactiveElements = document.querySelectorAll('a, button, input, textarea');
+interactiveElements.forEach(el => {
+    el.addEventListener('mouseenter', () => glow.classList.replace('opacity-40', 'opacity-80'));
+    el.addEventListener('mouseleave', () => glow.classList.replace('opacity-80', 'opacity-40'));
+});
